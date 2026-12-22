@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -12,14 +13,18 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running app.py...'
-                bat '" C:\\Users\\STUDENT\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"app.py'
+
+                bat '''
+                    "C:\\Program Files\\Python314\\python.exe" --version
+                    "C:\\Program Files\\Python314\\python.exe" app.py
+                '''
             }
         }
 
         stage('Code Stability Check') {
             steps {
                 echo 'Verifying pipeline execution...'
-                bat 'echo "Python script executed successfully!"'
+                bat 'echo Python script executed successfully!'
             }
         }
     }
