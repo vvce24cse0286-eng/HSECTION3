@@ -11,8 +11,8 @@ pipeline {
 
         stage('Build & Execute Script') {
             steps {
-                echo 'Running test.py...'
-                bat '" C:\Users\STUDENT\AppData\Local\Microsoft\WindowsApps\python.exe"test.py'
+                echo 'Running app.py...'
+                bat '" C:\Users\STUDENT\AppData\Local\Microsoft\WindowsApps\python.exe"app.py'
             }
         }
 
